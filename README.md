@@ -1,11 +1,11 @@
 # SIGNTEL GO-TO-MARKET (GTM) STRATEGY & KPI ANALYSIS (Team Project)
 
-### Executive Summary
+## Executive Summary
 
 As part of a team project, we developed a Go-To-Market (GTM) strategy and performance measurement framework for Signtel, a logistics platform focused on intra-city deliveries in Lagos. The project involved defining target markets, identifying key performance indicators (KPIs), designing execution channels, and assessing product and operational readiness. The goal was to ensure that Signtel could launch successfully with a data-driven strategy and measurable outcomes. The analysis was supported using Power BI dashboards to structure KPIs and monitor performance.
 
 
-###Problem Statement
+## Problem Statement
 
 This project aimed to answer key questions:
 
@@ -21,7 +21,7 @@ Is the product operationally ready for launch?
 
 
 
-### Methodology
+## Methodology
 
 Defined business objectives and GTM strategy
 
@@ -39,7 +39,7 @@ Visualized insights using Power BI
 
 
 
-###Product Overview
+## Product Overview
 
 Signtel is a logistics platform connecting users with verified drivers for intra-city deliveries.
 
@@ -53,11 +53,11 @@ KYC-verified drivers
 
 PIN-based delivery confirmation
 
-The platform differentiates itself through security, transparency, and affordability
 
 
-### KPI Framework
-Leading Indicators (Early Signals)
+## KPI Framework
+
+### Leading Indicators (Early Signals)
 
 Active users
 
@@ -83,30 +83,19 @@ Repeat usage
 
 Driver retention
 
-These metrics measure long-term performance and sustainability
 
 
 
-### Target Market Strategy
+## Target Market Strategy
 
 Primary Segments: SMEs, Retailers, and E-commerce vendors
 
-These groups generate high delivery volume and repeat usage
-
-
-
-### Secondary Segments
-
-Individuals
-
-Young professionals
-
-Important for growth but not the initial focus
+Secondary Segments: Individuals, and Young professionals
 
 
 
 
-### Geographic Focus
+## Geographic Focus
 
 The strategy prioritizes high-demand areas in Lagos:
 
@@ -121,7 +110,7 @@ Focusing on these areas improves operational efficiency and demand concentration
 
 
 
-### Channels & Execution Plan
+## Channels & Execution Plan
 
 The GTM strategy uses multiple acquisition channels:
 
@@ -133,12 +122,10 @@ Business partnerships
 
 Offline marketing
 
+
 Each channel is mapped to specific KPIs across the funnel:
 
-
-
-
-### Awareness
+Awareness
 
 Acquisition
 
@@ -146,34 +133,8 @@ Activation
 
 Retention
 
-Product & Operational Readiness
-Product Readiness
 
-Key capabilities required before launch:
-
-KYC verification
-
-Real-time tracking
-
-PIN confirmation
-
-Payment systems
-
-Admin dashboard
-
-👉 These features support trust and reliability
-
-Driver Operations
-
-Driver acquisition and onboarding
-
-Incentive programs
-
-Retention strategies
-
-👉 These are linked to supply-side KPIs such as driver activation and retention
-
-Key Insights
+## Key Insights
 
 SMEs and e-commerce vendors are the most valuable early users
 
@@ -185,7 +146,9 @@ Security and transparency are major differentiators
 
 Data tracking is critical for performance monitoring
 
-Recommendations
+
+
+## Recommendations
 
 Position security as a core differentiator
 
@@ -201,7 +164,9 @@ Ensure pricing is transparent and competitive
 
 Complete core product features before scaling
 
-Skills Demonstrated
+
+
+## Skills Demonstrated
 
 KPI Design & Performance Measurement
 
@@ -215,7 +180,9 @@ Market Segmentation
 
 Strategic Thinking
 
-Limitations
+
+
+## Limitations
 
 Pre-launch analysis with no real performance data
 
@@ -223,6 +190,8 @@ Based on assumptions and planned features
 
 Market dynamics may change
 
-What I Learned
+
+
+## What I Learned
 
 This project helped me understand how to translate business strategy into measurable KPIs and how to align product, operations, and marketing for a successful launch. It also strengthened my ability to work with data to support strategic decisions.
